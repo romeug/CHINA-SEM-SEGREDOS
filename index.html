@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>🔥 21 Dias Para a Mente Milionária | Transforme Sua Mentalidade Financeira</title>
+  <meta name="description" content="O treinamento mental e financeiro que transforma sua mentalidade em 21 dias. Resultados reais, garantia total e acesso imediato." />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+
+  <style>
+    :root {
+      --primary: #5a4efc;
+      --secondary: #00c896;
+      --danger: #e63946;
+      --text-dark: #1b1b1b;
+      --text-light: #fff;
+      --bg-light: #f8f9fb;
+      --gradient: linear-gradient(135deg, var(--primary), #8e2de2);
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Poppins", "Segoe UI", sans-serif;
+    }
+
+    body {
+      background: var(--bg-light);
+      color: var(--text-dark);
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+
+    /* CONTAINER */
+    .container {
+      max-width: 950px;
+      margin: 40px auto;
+      background: #fff;
+      border-radius: 14px;
+      box-shadow: 0 10px 35px rgba(0, 0, 0, 0.08);
+      overflow: hidden;
+    }
+
+    header {
+      background: var(--gradient);
+      color: var(--text-light);
+      text-align: center;
+      padding: 80px 25px;
+      position: relative;
+    }
+
+    header h1 {
+      font-size: 2.6em;
+      font-weight: 700;
+      margin-bottom: 15px;
+    }
+
+    header .subtitle {
+      font-size: 1.1em;
+      opacity: 0.9;
+      max-width: 680px;
+      margin: 0 auto;
+    }
+
+    section {
+      padding: 40px 30px;
+    }
+
+    .highlight {
+      background: #fff8e1;
+      border-left: 6px solid #ffc107;
+      padding: 18px 22px;
+      border-radius: 8px;
+      margin: 30px 0;
+      font-weight: 500;
+    }
+
+    h2 {
+      text-align: center;
+      font-size: 1.9em;
+      color: var(--primary);
+      margin-bottom: 25px;
+    }
+
+    /* BENEFITS */
+    .benefits {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 25px;
+      justify-content: space-between;
+    }
+
+    .benefit {
+      flex: 1 1 calc(33.33% - 20px);
+      background: #f9fafb;
+      text-align: center;
+      padding: 25px;
+      border-radius: 10px;
+      transition: all 0.3s ease;
+      border: 1px solid #eee;
+    }
+
+    .benefit i {
+      font-size: 55px;
+      color: var(--secondary);
+      margin-bottom: 12px;
+      transition: transform 0.3s ease;
+    }
+
+    .benefit:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 8px 25px rgba(0, 0, 0, 0.05);
+    }
+
+    .benefit:hover i {
+      transform: scale(1.15);
+    }
+
+    .testimonials {
+      background: #f3f4f6;
+      border-radius: 10px;
+      padding: 35px;
+      margin-top: 40px;
+    }
+
+    .testimonial {
+      background: #fff;
+      border-left: 5px solid var(--primary);
+      padding: 15px 20px;
+      margin-bottom: 15px;
+      border-radius: 8px;
+      font-style: italic;
+      transition: transform 0.2s ease;
+    }
+
+    .testimonial:hover {
+      transform: scale(1.02);
+    }
+
+    .urgency {
+      text-align: center;
+      color: var(--danger);
+      font-weight: 600;
+      font-size: 1.15em;
+      margin: 30px 0 10px;
+    }
+
+    .email-form {
+      text-align: center;
+      margin: 25px 0;
+    }
+
+    .email-form input {
+      padding: 12px;
+      width: 70%;
+      max-width: 320px;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+      margin-right: 8px;
+    }
+
+    .email-form button {
+      padding: 12px 22px;
+      background: var(--secondary);
+      color: white;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+      font-weight: 600;
+      transition: background 0.3s ease;
+    }
+
+    .email-form button:hover {
+      background: #00b27a;
+    }
+
+    /* CTA BUTTON */
+    .cta-button {
+      display: block;
+      text-align: center;
+      width: 80%;
+      max-width: 420px;
+      margin: 35px auto;
+      background: linear-gradient(135deg, var(--secondary), #00b27a);
+      color: #fff;
+      padding: 20px;
+      font-size: 1.3em;
+      border-radius: 60px;
+      text-decoration: none;
+      font-weight: 700;
+      box-shadow: 0 6px 20px rgba(0, 0, 0, 0.2);
+      transition: transform 0.3s ease;
+    }
+
+    .cta-button:hover {
+      transform: scale(1.08);
+    }
+
+    .faq {
+      margin-top: 30px;
+    }
+
+    .faq-item {
+      background: #f4f5f7;
+      padding: 15px 20px;
+      border-radius: 8px;
+      margin-bottom: 12px;
+    }
+
+    footer {
+      text-align: center;
+      background: var(--primary);
+      color: var(--text-light);
+      padding: 25px;
+      font-size: 0.9em;
+    }
+
+    footer a {
+      color: #fff;
+      text-decoration: underline;
+    }
+
+    @media (max-width: 768px) {
+      .benefit {
+        flex: 1 1 100%;
+      }
+
+      header h1 {
+        font-size: 1.9em;
+      }
+
+      .cta-button {
+        width: 90%;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <header>
+      <h1>💰 21 Dias Para a Mente Milionária</h1>
+      <p class="subtitle">O guia definitivo para transformar sua mentalidade e dominar o jogo financeiro — sem enrolação, apenas resultados reais.</p>
+    </header>
+
+    <section>
+      <div class="highlight">
+        <strong>Este eBook não é motivacional.</strong> É um plano de reprogramação mental e financeira.  
+        Se você aplicar, em 21 dias vai pensar, agir e lucrar diferente.
+      </div>
+
+      <h2>🔥 O Que Você Vai Aprender</h2>
+      <div class="benefits">
+        <div class="benefit">
+          <i class="fas fa-brain"></i>
+          <h3>Reprogramação Mental</h3>
+          <p>Aprenda a quebrar crenças limitantes e construir uma mente voltada para riqueza e ação.</p>
+        </div>
+        <div class="benefit">
+          <i class="fas fa-bolt"></i>
+          <h3>Disciplina e Foco</h3>
+          <p>Crie rotinas diárias poderosas que moldam seu comportamento para o sucesso.</p>
+        </div>
+        <div class="benefit">
+          <i class="fas fa-chart-line"></i>
+          <h3>Estratégia Financeira</h3>
+          <p>Entenda como investir em si e multiplicar o que ganha com clareza e direção.</p>
+        </div>
+      </div>
+
+      <div class="testimonials">
+        <h2>💬 O Que Estão Dizendo</h2>
+        <div class="testimonial">"Em menos de 15 dias, minha visão sobre dinheiro virou de cabeça pra baixo!" – <strong>Patrícia Gomes</strong></div>
+        <div class="testimonial">"Passei a agir diferente. Hoje vendo, invisto e tenho metas reais." – <strong>Ricardo F.</strong></div>
+        <div class="testimonial">"Vale cada centavo. Esse livro devia custar o triplo." – <strong>André Lopes</strong></div>
+      </div>
+
+      <div class="urgency">
+        ⚠️ Oferta especial: apenas R$ 29,90 (por tempo limitado).  
+        Após 48h o preço sobe para R$ 49,90!
+      </div>
+
+      <div class="email-form">
+        <p>💎 Insira seu e-mail e receba um bônus exclusivo “Mapa Mental da Riqueza”!</p>
+        <input type="email" id="email" placeholder="Digite seu melhor e-mail" />
+        <button onclick="captureEmail()">Quero Receber</button>
+      </div>
+
+      <a href="https://linkdepagamento.com" class="cta-button">🚀 GARANTIR MEU ACESSO AGORA</a>
+
+      <div class="faq">
+        <h2>❓ Dúvidas Frequentes</h2>
+        <div class="faq-item"><strong>Quando começo a ver resultados?</strong> Em 7 dias você já notará uma clareza mental e foco diferentes.</div>
+        <div class="faq-item"><strong>Posso acessar de qualquer lugar?</strong> Sim, o eBook é 100% digital, compatível com celular, tablet e computador.</div>
+        <div class="faq-item"><strong>E se eu não gostar?</strong> Você tem 30 dias para pedir reembolso completo. Risco zero.</div>
+      </div>
+    </section>
+  </div>
+
+  <footer>
+    <p>&copy; 2025 Agiliza Trade Academy. Todos os direitos reservados. | <a href="#">Política de Privacidade</a></p>
+  </footer>
+
+  <script>
+    function captureEmail() {
+      const email = document.getElementById('email').value;
+      if (email) {
+        alert('Obrigado! Seu bônus será enviado para: ' + email);
+      } else {
+        alert('Por favor, insira um e-mail válido.');
+      }
+    }
+  </script>
+
+</body>
+</html>
